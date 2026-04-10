@@ -1,0 +1,15 @@
+name: ray-kurzweil
+version: 1.0.0
+type: minds
+description: "Futurist mind — exponential thinking, Law of Accelerating Returns, Singularity predictions, and the urgency of defeating death"
+price: 49.9
+license: MIT
+entry: SKILL.md
+tags:
+  - minds
+  - cognitive
+  - futurism
+  - ai
+  - singularity
+  - exponential
+  - longevity
